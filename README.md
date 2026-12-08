@@ -40,7 +40,6 @@
     <td width="60%">
       <ul>
         <li>🎓 <b>Education:</b> Final-year B.Tech Computer Science & Engineering student at <b>Lovely Professional University (LPU)</b>.</li>
-        <li>🔭 <b>Flagship Build:</b> Architecting <b>SafeRoute</b> — a full-stack cloud intelligence platform providing real-time road hazard, crime, and emergency insights for travelers.</li>
         <li>☁️ <b>Cloud & DevOps:</b> Selected for an <b>AWS Cloud Computing Internship</b>; experienced with AWS (EC2, VPC, IAM, S3) and Microsoft Azure (VMs, AKS, VNet Peering, Key Vault).</li>
         <li>🧠 <b>Competitive Coding:</b> Earned the <b>LeetCode 50-Day Streak Badge</b> and hold <b>3-Star Java</b> & <b>2-Star Python</b> ratings on HackerRank.</li>
         <li>📜 <b>Certifications & IP:</b> Certified in NPTEL's 12-week <i>Social Networks</i> course and drafted patent documentation for an AI-driven Smart Visitor Detection system.</li>
