@@ -1,11 +1,13 @@
-<!-- ANIMATED CYBER-CRIMSON HEADER -->
+<!-- CUSTOM SELF-HOSTED ANIMATED SVG HEADER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:9F1239,100:F43F5E&height=170§ion=header&text=Aryan%20Raj&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Software%20Engineer%20%7C%20Cloud%20%26%20DevOps%20Architect%20%7C%20Final-Year%20CSE%20%40%20LPU&descAlignY=60&descSize=16&descColor=FDA4AF" width="100%" />
+  <img src="./header.svg" width="100%" alt="Aryan Raj Banner" />
 </p>
 
-<!-- ANIMATED TYPING SUBTITLE -->
+<!-- CREATIVE ARCHITECTURE & ROLE BADGE MATRIX -->
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8¢er=true&vCenter=true&width=750&lines=Building+Cloud-Native+Platforms+%26+Scalable+Web+Systems;AWS+%26+Microsoft+Azure+Infrastructure+Enthusiast;Algorithmic+Problem+Solver+%7C+C%2B%2B%2C+Java+%26+Python;Open+to+Software+Engineering+%26+Cloud+Opportunities" alt="Typing SVG" />
+  <img src="https://img.shields.io/badge/⚡_ROLE-Full--Stack_%26_Cloud_Engineer-0F172A?style=for-the-badge&labelColor=F43F5E" />
+  <img src="https://img.shields.io/badge/☁️_CLOUD-AWS_%7C_Microsoft_Azure-0F172A?style=for-the-badge&labelColor=38BDF8" />
+  <img src="https://img.shields.io/badge/🧠_DSA-LeetCode_50%2B_Streak-0F172A?style=for-the-badge&labelColor=8B5CF6" />
 </p>
 
 <!-- SOCIAL & CONTACT PILLS -->
@@ -135,5 +137,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:F43F5E,50:9F1239,100:0F172A&height=110§ion=footer" width="100%" />
+  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" />
 </p>
