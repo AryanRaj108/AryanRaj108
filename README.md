@@ -96,6 +96,12 @@
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=AryanRaj108&theme=tokyo-night&hide_border=true" alt="Activity Graph" />
 </p>
 
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
+
+<p align="center">
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight"e=The%20best%20way%20to%20predict%20the%20future%20is%20to%20invent%20it.&author=Alan%20Kay" alt="Dev Quote" />
+</p>
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=AryanRaj108&label=Profile%20Views&color=6366F1&style=flat" alt="Profile Views" />
 </p>
