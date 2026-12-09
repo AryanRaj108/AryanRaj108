@@ -1,37 +1,5 @@
 <!-- CUSTOM SELF-HOSTED ANIMATED SVG HEADER -->
-name: Generate Snake Animation
 
-on:
-  schedule:
-    - cron: "0 */12 * * *"
-  workflow_dispatch:
-  push:
-    branches:
-      - main
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-    timeout-minutes: 5
-    steps:
-      - name: Generate github-contribution-grid-snake.svg
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: AryanRaj108
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Push to output branch
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 <!-- CREATIVE ARCHITECTURE & ROLE BADGE MATRIX -->
 <p align="center">
   <img src="https://img.shields.io/badge/⚡_ROLE-Full--Stack_%26_Cloud_Engineer-0F172A?style=for-the-badge&labelColor=F43F5E" />
