@@ -1,4 +1,7 @@
 <!-- CUSTOM SELF-HOSTED ANIMATED SVG HEADER -->
+<p align="center">
+  <img src="./header.svg" width="100%" alt="Aryan Raj Banner" />
+</p>
 
 <!-- CREATIVE ARCHITECTURE & ROLE BADGE MATRIX -->
 <p align="center">
@@ -37,6 +40,7 @@
     <td width="60%">
       <ul>
         <li>🎓 <b>Education:</b> Final-year B.Tech Computer Science & Engineering student at <b>Lovely Professional University (LPU)</b>.</li>
+        <li>🔭 <b>Flagship Build:</b> Architecting <b>SafeRoute</b> — a full-stack cloud intelligence platform providing real-time road hazard, crime, and emergency insights for travelers.</li>
         <li>☁️ <b>Cloud & DevOps:</b> Selected for an <b>AWS Cloud Computing Internship</b>; experienced with AWS (EC2, VPC, IAM, S3) and Microsoft Azure (VMs, AKS, VNet Peering, Key Vault).</li>
         <li>🧠 <b>Competitive Coding:</b> Earned the <b>LeetCode 50-Day Streak Badge</b> and hold <b>3-Star Java</b> & <b>2-Star Python</b> ratings on HackerRank.</li>
         <li>📜 <b>Certifications & IP:</b> Certified in NPTEL's 12-week <i>Social Networks</i> course and drafted patent documentation for an AI-driven Smart Visitor Detection system.</li>
@@ -120,8 +124,13 @@
   <img src="https://streak-stats.demolab.com?user=AryanRaj108&theme=radical&hide_border=true&background=0F172A&ring=F43F5E&fire=38BDF8&currStreakLabel=F43F5E" alt="GitHub Streak" />
 </p>
 
+<!-- GITHUB CONTRIBUTION SNAKE -->
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AryanRaj108&bg_color=0F172A&color=38BDF8&line=F43F5E&point=FFFFFF&area=true&area_color=881337&hide_border=true" width="95%" alt="Contribution Graph" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AryanRaj108/AryanRaj108/output/github-contribution-grid-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AryanRaj108/AryanRaj108/output/github-contribution-grid-snake.svg" />
+    <img alt="GitHub Contribution Snake" src="https://raw.githubusercontent.com/AryanRaj108/AryanRaj108/output/github-contribution-grid-snake-dark.svg" width="95%" />
+  </picture>
 </p>
 
 ---
