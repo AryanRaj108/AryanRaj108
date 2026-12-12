@@ -1,6 +1,6 @@
 <!-- CUSTOM SELF-HOSTED ANIMATED SVG HEADER -->
 <p align="center">
-  <img src="./header.svg" width="100%" alt="Aryan Raj Banner" />
+  <img src="./header.svg" width="100%" alt="Aryan Raj Banner;" />
 </p>
 
 <!-- CREATIVE ARCHITECTURE & ROLE BADGE MATRIX -->
